@@ -1,0 +1,199 @@
+(footprint "BNO085-Breakout"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bcc1051a-7194-4bb4-9b7e-f2466cc49d9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "BNO085-Breakout"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4a60869c-d49f-47cf-8394-6273e1245100")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b204e15-31dc-468f-9de2-f9b14d19f0a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b579801-5e6b-4c0c-8477-29369c42483d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -12.77 -11.43)
+		(end 12.77 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1ad3ff38-34b9-42bc-a341-f18ba17ed8c1")
+	)
+	(fp_rect
+		(start -13.27 -11.93)
+		(end 13.27 11.93)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2ffb888b-66ce-4ea5-9734-79b5287ce810")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fe8858b9-5970-4e8f-83eb-414eccc67ce1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd circle
+		(at -10.16 -8.89 90)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fa9af00c-c48d-46b4-bba9-a0db66f1caf6")
+	)
+	(pad "" smd circle
+		(at -10.16 8.89 90)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0dc3b7a4-4748-400a-a9e5-5bc3db12bb9d")
+	)
+	(pad "" smd circle
+		(at 10.16 -8.89 90)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6778e159-183b-4cd0-bd23-a89bc206d4c7")
+	)
+	(pad "" smd circle
+		(at 10.16 8.89 90)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a230b7c6-24d8-4da3-a6d3-89668141193f")
+	)
+	(pad "1" smd circle
+		(at -6.35 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fd856590-703e-48d2-b4c1-e5e1ecc15281")
+	)
+	(pad "2" smd circle
+		(at -3.81 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2216f1c-94c5-4c18-8958-598567259acc")
+	)
+	(pad "3" smd circle
+		(at -1.27 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cad0425f-871e-4556-a4da-9cb9cd8e2e15")
+	)
+	(pad "4" smd circle
+		(at 1.27 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b368139-7499-4593-9474-076cbb7e63ba")
+	)
+	(pad "5" smd circle
+		(at 3.81 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6469d52b-1375-4a24-8313-e7b069d70717")
+	)
+	(pad "6" smd circle
+		(at 6.35 8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "928ad0b3-e05a-407a-bf0b-2ed7f7fc8dfa")
+	)
+	(pad "7" smd circle
+		(at 6.35 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3757eb07-b9c5-4476-bb86-8881fc1eaf40")
+	)
+	(pad "8" smd circle
+		(at 3.81 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "79812bc4-bb2b-43c5-9928-cd935feaf8e8")
+	)
+	(pad "9" smd circle
+		(at 1.27 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e737457b-bfc9-41ba-9f33-b35afb371ea8")
+	)
+	(pad "10" smd circle
+		(at -1.27 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e402fe20-d629-4491-ae3f-d2c69a2f00ef")
+	)
+	(pad "11" smd circle
+		(at -3.81 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "780dab01-45b3-404e-97be-a3d55b501a3b")
+	)
+	(pad "12" smd circle
+		(at -6.35 -8.89 90)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9b2e43d1-5ac5-41dd-be29-d54fd59109e4")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/4754 BNO085 STEMMA QT.step"
+		(offset
+			(xyz -12.5 -11.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
