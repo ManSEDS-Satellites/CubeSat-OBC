@@ -217,6 +217,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/5c5fe2ba-36d7-4662-8b6c-19a2bc9af246")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -370,6 +376,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/3557618e-86d5-4d02-a87f-5f1430dfc040")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -526,6 +538,12 @@
 		(path "/f69bf024-e636-4338-bf6c-c94641d9e4b0")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -682,6 +700,12 @@
 		(path "/21fe12ac-7a63-491d-9768-a6ff967a5b36")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -838,6 +862,12 @@
 		(path "/3e36ddc3-1271-41ed-bae0-da1c6fa89705")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -991,6 +1021,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/fc9b25d2-af56-4926-b867-a0779ece0e49")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1143,6 +1179,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/2b5150a1-7bc6-4715-b548-7f501124d9bb")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1295,6 +1337,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/118495e5-2013-42e5-803a-591ec3149876")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1447,9 +1495,31 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x8.7mm*P1.27mm*")
-		(path "/d3470dde-6ab0-4680-a875-6718e2319e24")
+		(path "/6f40294a-6dd0-48a8-b794-3e75dc3c7401")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "10" "9" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "14")
+			)
+			(unit
+				(name "E")
+				(pins "4" "11")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1885,6 +1955,12 @@
 		(path "/0243b494-df0b-4c69-835c-74dafcbca969")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2038,6 +2114,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/c7d800dd-7de0-4ea1-8b7e-5f6b5321cd1d")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2190,6 +2272,12 @@
 		(path "/c0a65296-c50f-4ad2-ad13-02662e97f9bc")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2346,6 +2434,12 @@
 		(path "/a574f8c6-dd2e-4370-ae09-7e88310e4cd3")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2501,6 +2595,12 @@
 		(path "/876b70ce-a5fd-4b11-9eb5-7a508b0df3c6")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2659,6 +2759,12 @@
 		(path "/9394feb1-e0a8-44d7-b479-b2bd922599f6")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2777,6 +2883,12 @@
 		(path "/32a657e9-94a2-4cec-b442-af2e968445a0")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2933,6 +3045,12 @@
 		(path "/0e995473-56dd-40ab-b96b-2905c6cbbb2f")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3086,6 +3204,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/f61a7c4b-0284-415b-8f83-4c454a3c630b")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3446,6 +3574,12 @@
 		(path "/4fba04ae-6ff0-4fdf-b551-602e0051a253")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3602,6 +3736,12 @@
 		(path "/fa47dcd6-fe19-4708-9362-91b887818398")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3755,6 +3895,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/208361e7-330b-451b-85a6-48c828ba628a")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3899,7 +4045,13 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/63bc1454-0035-46ce-8252-ba1002e6c3c7")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "12" "14" "13" "1" "8" "6" "7" "5" "2" "3" "10" "11" "4" "9")
+			)
+		)
+		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 1.35)
@@ -4289,6 +4441,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/570af529-4902-4fd1-8e11-2276380bb03f")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4442,6 +4600,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/894acf71-01eb-419f-8277-07ec904ca14b")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4595,6 +4759,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/d144f4e3-8ea0-436b-9573-587a050b4f60")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4741,6 +4911,16 @@
 		(path "/f40a26a5-45d3-4619-8b56-48750cbc2d19")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "20" "21" "23" "24" "25" "26" "29" "30" "31" "32" "33" "34" "22"
+					"35" "36" "19" "37" "38" "15" "39" "16" "17" "18" "14" "27" "1" "28"
+					"41" "54" "49" "9" "43" "3" "12" "52" "46" "6" "40" "2" "4" "5" "7"
+					"8" "10" "11" "13" "42" "44" "45" "47" "48" "50" "51" "53"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5482,6 +5662,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/d55498f8-38c5-4343-8a5f-eb2c3e175cf0")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5839,6 +6029,12 @@
 		(path "/b3119036-24ef-4b64-a379-c9622305e5a8")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6474,6 +6670,12 @@
 		(path "/19fc0884-eeeb-4a0e-a4a1-bae943bff9a2")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6627,6 +6829,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/d02a94bd-c020-421d-ba9f-985115d87383")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6983,6 +7195,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/7bdde26a-d498-499b-81fb-8f7e5891641f")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7138,6 +7356,12 @@
 		(path "/ecd5a5dc-3098-4499-b407-e6dc28028570")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7289,6 +7513,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/3e40d55c-1b5b-48b2-b2fb-372166b92beb")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3" "5" "6" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7645,6 +7875,12 @@
 		(path "/d540672f-a5f0-44ba-b0ae-de0150bd167f")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "6" "5" "2" "3" "7" "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8013,6 +8249,12 @@
 		(path "/ee8dd909-5e7d-4a87-897c-a3995eff563b")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8190,6 +8432,12 @@
 		(path "/f0e41e26-0473-44ec-8521-64160f391c27")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8802,6 +9050,12 @@
 		(path "/591d90c1-439e-4d27-b8da-55570ad093e2")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8955,6 +9209,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/11e1bbcd-d0f5-49d3-ab14-0f3dfc718925")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9111,6 +9371,12 @@
 		(path "/b35fc5f9-2b5f-4527-b8ed-81deed4556fc")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9731,6 +9997,14 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/b1dc1edc-072a-4af5-9894-06617ddb63c7")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "11" "13" "15" "17" "19" "2" "4" "6" "8" "10"
+					"12" "14" "16" "18" "20"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10188,6 +10462,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/d4925e82-8cf1-4306-9d1f-1f24bb49e1bb")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10341,6 +10621,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/61651de5-da50-4773-b4fa-de44d956df2a")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10480,6 +10766,12 @@
 		(path "/708b5f8d-62a0-4ddd-a357-001673b26420")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10812,6 +11104,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/2053aff1-1d8c-4a9a-9c11-b9b6e6daa827")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10965,6 +11263,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/c88f94fc-5272-44a3-b599-24938de5edd3")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11118,6 +11422,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/c7896469-e1e1-409c-902d-57a11c35d6b3")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11274,6 +11584,12 @@
 		(path "/5003be0e-f799-4bab-bac0-88666cd36142")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11432,6 +11748,12 @@
 		(path "/1fab1499-cc88-460f-bb51-c812003607bc")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -11550,6 +11872,12 @@
 		(path "/af801839-3b14-44ba-b7d7-c56e2b59f887")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12569,6 +12897,12 @@
 		(path "/0b1edfd3-ecf9-4bfc-b2dd-2c7b03111f40")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12724,7 +13058,13 @@
 		(path "/0fb3ef18-36b4-4c15-bf42-d3fbdd7faa43")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -12870,6 +13210,12 @@
 		(path "/04ee643e-36d1-4770-a80f-eca70ad8590d")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -12985,6 +13331,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/e11a2bef-3f47-4d6b-88d3-bc0ea48f7348")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13138,6 +13490,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/79c5628d-60a0-4c07-9f2f-f5587f005681")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13291,6 +13649,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/cc2303af-1ae9-4c7a-950e-22604892eb07")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13443,6 +13807,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/81018516-fb44-40d0-8005-ec22aa12a707")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13595,6 +13965,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/5d8f1676-9874-4a31-b305-9162f7761336")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "4" "5" "8" "3" "2" "7" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13974,6 +14350,12 @@
 		(path "/db58da57-dc2b-41c1-82dd-ff65e0abdcf1")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14120,6 +14502,12 @@
 		(path "/6cc0c659-bfd6-4a34-8d8e-594db03c360e")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -14235,6 +14623,14 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/a45fd9b1-990e-499a-ae2c-861c895ba10b")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "9" "11" "13" "15" "17" "19" "2" "4" "6" "8" "10"
+					"12" "14" "16" "18" "20"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14721,6 +15117,12 @@
 		(path "/65492119-c9b0-4452-8140-6686887d7ff5")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15327,6 +15729,12 @@
 		(path "/b884a551-a61b-4d9b-a7a2-ce352d6e866a")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -15446,6 +15854,12 @@
 		(path "/a4fb5506-2429-4d48-8214-97ac6fa8ba39")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16078,6 +16492,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/dda15c7d-c464-40f6-a3e2-5c5322be8bcb")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16231,6 +16651,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/6be0ad62-350e-4af9-830a-2128ff188bd8")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16386,7 +16812,13 @@
 		(path "/db8dcc4b-7881-4a45-b258-ec9e61749acb")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -16542,6 +16974,12 @@
 		(path "/e2aa5581-bbaa-41c3-a1e8-0dd90486097f")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17155,6 +17593,12 @@
 		(path "/af51a1e3-961d-4e4a-a7a5-b19feb3be2da")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17767,6 +18211,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/a76478dd-7d8f-43cf-b233-6494bf195b19")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "3" "1" "4" "8" "7" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18144,6 +18594,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/d6c659dd-3cef-48bb-960c-6a6b3f0c889b")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18297,6 +18753,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/5445f584-a37c-4752-bfbf-cea1013dfd98")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18452,6 +18914,12 @@
 		(path "/a1b8bfd0-1018-4eeb-aaa4-43c4b97ae261")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18608,6 +19076,12 @@
 		(path "/923c89a8-785d-4c36-91e4-7dc8887f22d8")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20090,6 +20564,12 @@
 		(path "/6f6eeee1-0a9a-4f3e-87a2-0be1a515c936")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -20206,6 +20686,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/b7e8d1f4-6048-4cd5-bec9-d75aa297bdcc")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20358,6 +20844,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/48360d66-cbbd-452f-b135-fcf88ba40eee")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20514,6 +21006,12 @@
 		(path "/a138a62c-70a4-4991-96cc-5d270ea2a1b2")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20666,6 +21164,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/a4283657-4492-474d-b0a3-38ead1d3c50d")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20819,6 +21323,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/6fbafef7-b8ab-48b1-932c-779b92a78e5e")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21169,6 +21683,12 @@
 		(path "/faaa83fe-204c-4c95-9c0e-6aa13d04941d")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -21285,6 +21805,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/9981eae6-9a9f-47b7-b823-dd19ae553640")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21646,6 +22176,12 @@
 		(path "/f73ed7ad-3f9e-4a15-b6d4-1b04def72899")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21825,6 +22361,12 @@
 		(path "/14c2b118-6170-4a10-adb7-11635947a584")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21978,6 +22520,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/cb80dc15-491a-44cb-90a0-6ba8db91ef39")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22337,6 +22889,12 @@
 		(path "/a111ad75-41aa-4eeb-81fd-a10a4336a929")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22488,6 +23046,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/9c70433b-102e-4fea-987c-1ec3b814a4f7")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3" "5" "6" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22848,6 +23412,12 @@
 		(path "/dee9f4e4-b272-4440-8156-856d841f044f")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23481,6 +24051,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/89c1990c-535d-4954-b245-b25c88a6009b")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23633,6 +24209,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/607a00ff-e455-4a1e-99d2-0e552a6e1744")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23786,6 +24368,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/ef18e173-7b7e-4464-b0c1-91ffd2e2a43b")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23939,6 +24527,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/8555334f-0b91-41b6-b280-be63c75df139")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24092,6 +24686,12 @@
 		(path "/11c390c6-b95f-48d5-a953-6ee0a5075d3e")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24718,6 +25318,12 @@
 		(path "/748a23c0-e0a5-4de9-aeef-2f70b280ec5b")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -24827,6 +25433,12 @@
 		(path "/4a7404a8-a1b7-4fe3-a0db-52bdb0b5fb03")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -24943,6 +25555,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/f2b21d89-576b-445b-8594-04bc911e7207")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25096,6 +25714,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/ea50fe35-8993-44b7-8447-bf9931ed1d39")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25456,6 +26084,12 @@
 		(path "/702a8688-6cbf-4690-a591-c2b8d5fbb6f1")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25608,6 +26242,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/9d04f434-62b2-4921-a597-f37ef22a5c27")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25764,6 +26404,12 @@
 		(path "/8f9dedb0-3a7d-49d2-b03f-e96499bf7ed3")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25917,6 +26563,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/20300d8c-0f5a-4b77-a7b1-56863f573e81")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26073,6 +26725,23 @@
 		(path "/087bde7d-8d4a-4969-980d-2fd5555f169b")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "25" "138" "32" "143" "23" "24" "56" "57" "87" "88" "89" "90" "91"
+					"92" "93" "124" "125" "126" "127" "128" "129" "132" "10" "11" "12" "13"
+					"14" "15" "18" "19" "20" "21" "22" "49" "50" "53" "54" "55" "141" "142"
+					"1" "2" "3" "4" "5" "58" "59" "60" "63" "64" "65" "66" "67" "68" "71"
+					"106" "6" "17" "30" "39" "52" "62" "72" "61" "16" "83" "120" "130" "51"
+					"38" "94" "107" "84" "31" "108" "121" "131" "144" "95" "33" "34" "35"
+					"36" "37" "40" "41" "42" "43" "100" "101" "102" "103" "104" "105" "109"
+					"110" "46" "47" "48" "133" "134" "135" "136" "137" "139" "140" "69"
+					"70" "73" "74" "75" "76" "26" "27" "28" "29" "44" "45" "96" "97" "98"
+					"99" "111" "112" "113" "7" "8" "9" "114" "115" "116" "117" "118" "119"
+					"122" "123" "77" "78" "79" "80" "81" "82" "85" "86"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26407,7 +27076,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PE3-Pad2)")
 			(pinfunction "PE3_2")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6264f0ac-9604-47ca-bc06-ac34dde5b45e")
 		)
 		(pad "3" smd roundrect
@@ -26457,7 +27126,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PC13-Pad7)")
 			(pinfunction "PC13_7")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "f832a41b-61c6-4c01-af59-7bdd898ce004")
 		)
 		(pad "8" smd roundrect
@@ -27387,7 +28056,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA8-Pad100)")
 			(pinfunction "PA8_100")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "dc72f567-f663-438a-aca4-271ceda25e5d")
 		)
 		(pad "101" smd roundrect
@@ -27913,6 +28582,12 @@
 		(path "/e2eea5cf-3a05-4590-8c98-85d95895bd17")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28066,6 +28741,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/73e757d8-d7ac-4904-bef3-c17b74cc2c0c")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28219,6 +28900,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/76152546-b0d6-43c3-b984-0977d2eb0d56")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28371,6 +29058,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/ec7f4697-cd2f-46eb-aec1-0badb29368b3")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28747,6 +29440,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/baa342b8-1da5-4a88-bfb8-629a482fc53d")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29124,6 +29823,12 @@
 		(path "/3af88a09-95a9-443e-a991-8d46e3b909b1")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29276,6 +29981,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/940df6e9-3ede-4758-8b8b-14a8ce6a12cd")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29429,6 +30140,12 @@
 		(path "/c1d03a4a-98ec-47e0-816d-f6a3bc1901d7")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29582,6 +30299,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/19c38b84-1012-4182-967d-101215336d11")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29734,6 +30457,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/2ba45d76-4a8d-4b46-969c-bb3a26932052")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29886,6 +30615,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/5305d394-18ed-4db6-a2cf-1bb8d52f7f43")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30038,6 +30773,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/26e5c0e9-b241-4f05-a294-ae1f1a3bcc00")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30194,6 +30935,12 @@
 		(path "/dee4df3b-1c55-4dd3-b391-71b079d4d706")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30346,6 +31093,12 @@
 		(path "/423cf1f3-1357-4523-ab31-e0de3d8bddff")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "1" "8" "2" "3" "5" "6" "7")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30722,6 +31475,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/c44b3c43-f1f6-48e3-8f89-1075163b2d7e")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30877,6 +31636,12 @@
 		(path "/9022baf2-89e7-4b19-92f6-20539a767a59")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31033,7 +31798,13 @@
 		(path "/89539f77-7b55-40ba-b08d-5e48a269d256")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -31185,6 +31956,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/b0a99e1b-c171-4c4b-9172-bfb0d284f4bf")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31329,6 +32106,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/d161eb45-7842-432d-b36d-d06086ca8f84")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31602,6 +32385,12 @@
 		(path "/bc45a18f-a4f8-4df6-ad52-8d46e14fc95d")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31754,6 +32543,12 @@
 		(path "/fc8d33a6-b135-4d81-9992-da052cb33e95/a989af3a-a788-49f0-9422-b86b335c9694")
 		(sheetname "/Power Protection/")
 		(sheetfile "Power Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32153,6 +32948,12 @@
 		(path "/c45cb284-6f18-46ac-bc4a-b9f6f81ccfc7")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32310,6 +33111,12 @@
 		(path "/c43eafba-61b6-4dd0-bfc9-5fd643669979")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32488,6 +33295,12 @@
 		(path "/4729d3d0-ae8b-46f1-b041-5e932cf06514")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32644,6 +33457,12 @@
 		(path "/1a1d9bbc-a324-403c-b2fc-0e41d6ebd0d2")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33277,6 +34096,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/60eda3f6-346b-4d2e-ab3d-5ddaaa9b592e")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33423,6 +34248,12 @@
 		(path "/237b0254-356b-462d-91a9-3d986c9d854c")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "10" "9" "SH")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33859,7 +34690,7 @@
 			(size 0.8 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "SHIELD_11")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "336b2a67-8b4d-435e-9dbd-3d8eb2edf6d3")
 		)
@@ -33868,7 +34699,7 @@
 			(size 1.3 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "SHIELD_11")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "db19740f-1493-40a7-9b17-3c3bafb513fe")
 		)
@@ -33877,7 +34708,7 @@
 			(size 1.5 1.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "SHIELD_11")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "56f94f33-51db-4888-9828-4fd6e04e1a98")
 		)
@@ -33886,7 +34717,7 @@
 			(size 0.8 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "SHIELD_11")
+			(pinfunction "SHIELD_SH")
 			(pintype "passive")
 			(uuid "53335c33-51a2-4ed1-85dc-d182662f7be3")
 		)
@@ -34033,7 +34864,13 @@
 		(path "/522beaaf-7fb8-4c87-8790-86068dc75976")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -34191,6 +35028,12 @@
 		(path "/608f8ba2-8d9c-42c1-8f3b-b81c4483246c")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -34300,6 +35143,12 @@
 		(path "/b3e74268-6e48-4520-9c45-c7c3777ae9f7")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -34415,6 +35264,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/d1731a88-a216-4900-b3ad-34a57e5d7d80")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "4" "5" "8" "3" "2" "7" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34792,6 +35647,12 @@
 		(path "/e2b539ee-1430-4d32-a0cf-48246a87467a/390f6ff1-dd5a-49b4-a9a5-cf42469d3e2a")
 		(sheetname "/IO/")
 		(sheetfile "Bus_Trancievers.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34944,6 +35805,12 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/ad45e40e-89f2-494b-9751-cc0675b8a6c4")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35097,6 +35964,16 @@
 		(path "/4b577afa-c30e-4908-a25d-5915d5c3bb08/cbf616a2-afa4-4abc-aeae-6547878d430d")
 		(sheetname "/Bus Protection/")
 		(sheetfile "Bus_Protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "6" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "3" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35845,6 +36722,12 @@
 		(path "/35c25e1e-000e-4df6-a7f3-e1503c0a4e4f")
 		(sheetname "/")
 		(sheetfile "CDH-PCB.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -45760,6 +46643,158 @@
 		(layer "F.Cu")
 		(net "Net-(U12-~{RESET})")
 		(uuid "fed1d043-4eab-4647-802e-b9bf470677e8")
+	)
+	(segment
+		(start 112.975 117.55)
+		(end 114.425 119)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "0275b45d-f9fd-4c26-a6ec-e648ff7f07d9")
+	)
+	(segment
+		(start 118.65 114)
+		(end 119.85 115.2)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "1e0c0b5f-9d8e-40c5-9ec7-5d09a83754b8")
+	)
+	(segment
+		(start 122.4125 115.45)
+		(end 124.35 115.45)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "246aab9e-6d72-422e-97d4-a247437cf491")
+	)
+	(segment
+		(start 120.1 115.45)
+		(end 119.85 115.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "24e30ac8-e36e-4a34-871c-c33ed0cb6e6e")
+	)
+	(segment
+		(start 125.6 114.2)
+		(end 136.4 114.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "2e89bc48-3648-432d-9ba7-54059422a22e")
+	)
+	(segment
+		(start 140.2 116.2)
+		(end 140.825 116.825)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "32e12f79-21e7-47b3-a4cf-9dd9990a06e9")
+	)
+	(segment
+		(start 114.425 119)
+		(end 117 119)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "3395ddb3-da54-4df3-85f7-5e21018f8ca8")
+	)
+	(segment
+		(start 117 119)
+		(end 117.4 118.6)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "3b36237b-cd27-43a8-87ca-d951625d6aa3")
+	)
+	(segment
+		(start 117.4 114.6)
+		(end 118 114)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "48c17b91-8a78-4e8e-97a8-fb4350507ad0")
+	)
+	(segment
+		(start 136.4 114.2)
+		(end 138.4 116.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "5aec2797-694b-4aac-8409-73a4710dcdfa")
+	)
+	(segment
+		(start 140.825 116.825)
+		(end 140.825 117.8625)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "609d2580-1a80-4c8d-9e1a-dcaf81ea3d92")
+	)
+	(segment
+		(start 112.975 116.5)
+		(end 112.975 117.55)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "6ad3b560-74b4-4b12-899c-8162f552ceab")
+	)
+	(segment
+		(start 138.4 116.2)
+		(end 140.2 116.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "85cba89e-2f29-41a4-a5a4-eb86bdd895c9")
+	)
+	(segment
+		(start 117.4 118.6)
+		(end 117.4 114.6)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "9f4e7beb-c646-48e9-8221-96a3644e7c8b")
+	)
+	(segment
+		(start 118 114)
+		(end 118.65 114)
+		(width 0.6)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "c1b5b99a-286e-43bb-ad79-f4da9b98148e")
+	)
+	(segment
+		(start 122.4125 115.45)
+		(end 120.1 115.45)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "dc957cb5-fbab-4723-a40b-be06ca220d8c")
+	)
+	(segment
+		(start 140.825 117.8625)
+		(end 140.825 120.175)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "e5434590-57b3-42e8-80d8-9349925b8a5d")
+	)
+	(segment
+		(start 140.825 120.175)
+		(end 141.075 120.425)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "f3e61ef2-0ebc-4c70-a14d-6df8d1375f63")
+	)
+	(segment
+		(start 124.35 115.45)
+		(end 125.6 114.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V2")
+		(uuid "f4b8bf75-a894-47f7-b88e-7d5cd8d442bf")
 	)
 	(segment
 		(start 140.175 92.225)
@@ -55931,158 +56966,6 @@
 		(layer "F.Cu")
 		(net "Net-(U12-~{MR})")
 		(uuid "1e274c65-bf7c-411c-8b11-1e75eede4469")
-	)
-	(segment
-		(start 112.975 117.55)
-		(end 114.425 119)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "0275b45d-f9fd-4c26-a6ec-e648ff7f07d9")
-	)
-	(segment
-		(start 118.65 114)
-		(end 119.85 115.2)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "1e0c0b5f-9d8e-40c5-9ec7-5d09a83754b8")
-	)
-	(segment
-		(start 122.4125 115.45)
-		(end 124.35 115.45)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "246aab9e-6d72-422e-97d4-a247437cf491")
-	)
-	(segment
-		(start 120.1 115.45)
-		(end 119.85 115.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "24e30ac8-e36e-4a34-871c-c33ed0cb6e6e")
-	)
-	(segment
-		(start 125.6 114.2)
-		(end 136.4 114.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "2e89bc48-3648-432d-9ba7-54059422a22e")
-	)
-	(segment
-		(start 140.2 116.2)
-		(end 140.825 116.825)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "32e12f79-21e7-47b3-a4cf-9dd9990a06e9")
-	)
-	(segment
-		(start 114.425 119)
-		(end 117 119)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "3395ddb3-da54-4df3-85f7-5e21018f8ca8")
-	)
-	(segment
-		(start 117 119)
-		(end 117.4 118.6)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "3b36237b-cd27-43a8-87ca-d951625d6aa3")
-	)
-	(segment
-		(start 117.4 114.6)
-		(end 118 114)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "48c17b91-8a78-4e8e-97a8-fb4350507ad0")
-	)
-	(segment
-		(start 136.4 114.2)
-		(end 138.4 116.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "5aec2797-694b-4aac-8409-73a4710dcdfa")
-	)
-	(segment
-		(start 140.825 116.825)
-		(end 140.825 117.8625)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "609d2580-1a80-4c8d-9e1a-dcaf81ea3d92")
-	)
-	(segment
-		(start 112.975 116.5)
-		(end 112.975 117.55)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "6ad3b560-74b4-4b12-899c-8162f552ceab")
-	)
-	(segment
-		(start 138.4 116.2)
-		(end 140.2 116.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "85cba89e-2f29-41a4-a5a4-eb86bdd895c9")
-	)
-	(segment
-		(start 117.4 118.6)
-		(end 117.4 114.6)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "9f4e7beb-c646-48e9-8221-96a3644e7c8b")
-	)
-	(segment
-		(start 118 114)
-		(end 118.65 114)
-		(width 0.6)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "c1b5b99a-286e-43bb-ad79-f4da9b98148e")
-	)
-	(segment
-		(start 122.4125 115.45)
-		(end 120.1 115.45)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "dc957cb5-fbab-4723-a40b-be06ca220d8c")
-	)
-	(segment
-		(start 140.825 117.8625)
-		(end 140.825 120.175)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "e5434590-57b3-42e8-80d8-9349925b8a5d")
-	)
-	(segment
-		(start 140.825 120.175)
-		(end 141.075 120.425)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "f3e61ef2-0ebc-4c70-a14d-6df8d1375f63")
-	)
-	(segment
-		(start 124.35 115.45)
-		(end 125.6 114.2)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V2")
-		(uuid "f4b8bf75-a894-47f7-b88e-7d5cd8d442bf")
 	)
 	(zone
 		(net "+3.3V")

@@ -1186,7 +1186,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -10901,6 +10901,10 @@
 		(uuid "6ef34728-16df-423b-9d68-9c4b533a870d")
 	)
 	(no_connect
+		(at 21.59 179.07)
+		(uuid "6f0924cb-e324-44d1-ac88-d91e90616251")
+	)
+	(no_connect
 		(at 320.04 55.88)
 		(uuid "7025872f-042b-49b2-9c9b-746eafd94099")
 	)
@@ -10949,6 +10953,10 @@
 		(uuid "8ad4394a-7d8b-41c5-8df6-f3f948a1b66f")
 	)
 	(no_connect
+		(at 124.46 176.53)
+		(uuid "90220346-14fb-48f6-aa2d-ae559935a9f2")
+	)
+	(no_connect
 		(at 367.03 73.66)
 		(uuid "90d0a6d2-390d-40f6-9966-b173443459d8")
 	)
@@ -10971,6 +10979,10 @@
 	(no_connect
 		(at 332.74 60.96)
 		(uuid "9f855e12-e613-4ab3-8d4e-9203e300e704")
+	)
+	(no_connect
+		(at 124.46 77.47)
+		(uuid "a1bb96df-3f1a-425f-84eb-831a2554f242")
 	)
 	(no_connect
 		(at 332.74 73.66)
@@ -19263,10 +19275,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0fb3ef18-36b4-4c15-bf42-d3fbdd7faa43")
 		(property "Reference" "R22"
 			(at 302.26 238.7599 0)
@@ -20185,7 +20197,7 @@
 		(pin "4"
 			(uuid "809d9da2-1866-4ba5-8466-91dc88b01c84")
 		)
-		(pin "11"
+		(pin "SH"
 			(uuid "5e581a5e-f712-46f1-a60f-55e4cdf2d6f6")
 		)
 		(instances
@@ -21808,10 +21820,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "522beaaf-7fb8-4c87-8790-86068dc75976")
 		(property "Reference" "R25"
 			(at 355.6 214.6299 0)
@@ -23912,10 +23924,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "89539f77-7b55-40ba-b08d-5e48a269d256")
 		(property "Reference" "R21"
 			(at 302.26 214.6299 0)
@@ -28504,10 +28516,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "db8dcc4b-7881-4a45-b258-ec9e61749acb")
 		(property "Reference" "R26"
 			(at 355.6 238.7599 0)
